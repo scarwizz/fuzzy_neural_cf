@@ -1,0 +1,12 @@
+# Ignore datasets, model weights, caches
+data/movielens_100k/
+data/processed/
+data/bemf_models/
+data/fuzzy_memberships/
+results/
+__pycache__/
+*.pyc
+*.pth
+*.npy
+*.lock
+.DS_Store

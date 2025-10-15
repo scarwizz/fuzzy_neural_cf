@@ -1,0 +1,13 @@
+[project]
+name = "fuzzy_neural_cf"
+version = "0.1.0"
+description = "Reimplementation of Fuzzy Neural Collaborative Filtering (MovieLens 100K)"
+authors = [{ name = "Arpit Singh" }]
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch",
+    "numpy",
+    "tqdm",
+    "scikit-learn"
+]
