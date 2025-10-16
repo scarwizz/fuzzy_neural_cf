@@ -1,3 +1,10 @@
+## 🧠 Branch Summary
+
+| Branch | Description |
+|---------|-------------|
+| `main` | Baseline Fuzzy-Neural CF with pipeline and hyperparameter tuning |
+| `gaussian_fuzzy_cf_v2` | Improved Gaussian membership Fuzzy CF with Huber loss and deeper architecture |
+
 # 🎵 Fuzzy Neural Collaborative Filtering (MovieLens 100K)
 
 This repository implements the **Fuzzy Neural Collaborative Filtering (Fuzzy-Neural CF)** model inspired by the 2024 study, combining fuzzy logic and neural collaborative filtering to enhance recommendation accuracy.
